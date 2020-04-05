@@ -97,7 +97,8 @@ Process Right Click:
 
 		Note! This option will run in real time --> it may take a couple of seconds.
 
-	Struct Analysis - Run structanalysis plugin with type _EPROCESS and the address of 
+	Struct Analysis:
+		Run structanalysis plugin with type _EPROCESS and the address of 
 		the pressed process's _EPROCESS struct to analyze the specific _EPROCESS struct.
 		https://github.com/memoryforensics1/info/blob/master/StructAnalyzer.png
 
